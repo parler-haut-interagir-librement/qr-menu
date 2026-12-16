@@ -1,4 +1,4 @@
-<!-- phil-dev source-sha256=397f54d5b324c4dd00631c55341e5984e59f8e63621f35dfb6bfddea2bf63cb0 -->
+<!-- phil-dev source-sha256=1252795a2ae831f44b11fb59311ab57ce006cad8d4f661ba3a1ba9ae34f292a7 -->
 # Journal des modifications
 
 [English](CHANGELOG.md)
@@ -6,6 +6,16 @@
 Tous les changements notables de `phil/qr-menu` seront consignés dans ce fichier.
 
 Les mises à jour devraient suivre les principes de [Keep a CHANGELOG](https://keepachangelog.com/).
+
+## 0.1.1-alpha - 2026-12-16
+
+### Modifié
+
+- Exige `phil/money` 0.2, la version mineure publiée le 2026-12-15, et aucune plus ancienne.
+
+### Sécurité
+
+- Exige `phil/qr-code` 0.1.3-alpha, sa dernière version de sécurité ; les versions antérieures ne sont plus acceptées.
 
 ## 0.1.0-alpha - 2026-12-11
 
